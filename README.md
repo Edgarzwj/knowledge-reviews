@@ -1,9 +1,9 @@
+<p align="right"><strong>中文</strong> | <a href="./README_EN.md">English</a></p>
+
 # knowledge-reviews · 知识综述生成器
 
 > 一个**可复现、零幻觉、必溯源**的企业知识综述生成方案。
 > 基于腾讯云知（乐享）知识库的语义检索，把"一次真实检索"渲染成一页**单文件、全资源内联、暗色科技感**的 HTML 综述报告。
-
-[English version →](./README_EN.md)
 
 ---
 

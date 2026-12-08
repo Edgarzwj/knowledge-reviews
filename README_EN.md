@@ -1,9 +1,9 @@
+<p align="right"><a href="./README.md">中文</a> | <strong>English</strong></p>
+
 # knowledge-reviews · Knowledge Review Generator
 
 > A **reproducible, zero-hallucination, fully-sourced** enterprise knowledge-review pipeline.
 > Built on semantic search over Tencent Yunzhi (Lexiang) knowledge bases, it renders a *single-file, fully-inlined, dark-tech-styled* HTML review report from one real search session.
-
-[中文文档 →](./README.md)
 
 ---
 
@@ -111,7 +111,7 @@ Tools like scholar-rag and automated-slr-generator assume "the corpus is already
 `src/corpus_audit.py` takes several real searches (each with its hit document IDs and empty-container IDs), computes four hard metrics, and renders a verdict:
 
 - **Unique documents** — total distinct documents after dedup.
-- **Cross-query overlap** — whether different intents return the same document set (higher = more同质).
+- **Cross-query overlap** — whether different intents return the same document set (higher overlap means the result sets are more alike).
 - **Content-page ratio** — share of documents that actually have body text, after excluding empty KB/folder containers.
 - **Verdict** — sufficient / borderline / insufficient, with a one-line, number-backed reason.
 
